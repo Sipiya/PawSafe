@@ -1,0 +1,8 @@
+{
+  "name": "Copy of PawSafe Foundation - Animal Welfare NGO",
+  "description": "A high-converting NGO website for animal welfare focusing on rescue, rehabilitation, and adoption with a built-in content management dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
